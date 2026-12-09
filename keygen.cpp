@@ -87,4 +87,6 @@ int main(int argc, char** argv)
    cout << "Wrote public key to '" << absPathPUB << "'" <<endl;
    char *absPathPRI = realpath(argv[2], NULL);
    cout << "Wrote private keys to '" << absPathPRI << "'" << endl;
+   free(absPathPUB);
+   free(absPathPRI);
 }
