@@ -41,6 +41,7 @@ TEST_CASE("Testing numberTheory function templates")
 
    SECTION("Testing isPrime")
    {
+      CHECK_FALSE(isPrime(9));
       int code = 0;
       unsigned long long tests[] = {2, 48, 49, 50, 499, 47533, 47532, 47535};
       bool results[] = {true, false, false, false, true, true, false, false};
