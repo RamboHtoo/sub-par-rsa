@@ -36,13 +36,13 @@ ReallyLongInt::ReallyLongInt(long long num)
    {
       numDigits = log10(num) + 1;
    }
+   unsigned* d = new unsigned[numDigits];
    for(unsigned i = 0; i < numDigits; i++)
    {
-      unsigned* d = new unsigned[numDigits - i];
       d[numDigits - i - 1] = num % 10;
       num /= 10;
-      digits = d;
    }
+   digits = d;
    
 }
 
