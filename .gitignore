@@ -1,0 +1,14 @@
+.DS_Store
+*.o
+*.gcda
+*.gcno
+*.gcov
+*.info
+coverage/
+/decrypt
+/encrypt
+/keygen
+/ReallyLongIntTests
+/numberTheoryTests
+/public.key
+/private.key
